@@ -546,6 +546,15 @@ header nav .wa{width:40px;min-height:40px;padding:0;justify-content:center;margi
  #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
  .sheet .srch .ord{flex:1 1 100%}
 }
+
+/* passos: linha atrás dos números; botões dourados */
+.d3ol::before,.d3ol::after{z-index:0}
+.d3ol li{opacity:1;z-index:1}
+.d3ol li>b,.d3ol li>p{opacity:clamp(.3,calc((var(--p) * 4.2 - var(--i)) * 2 + .3),1)}
+.d3ol{padding-left:42px}.d3ol::before,.d3ol::after{left:18px;top:14px}
+.d3ol li::before{z-index:2;left:-38px;top:0;width:30px;height:30px;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--gold);background:#221b1c;color:var(--gold);font-size:17px;line-height:1}
+.btn.wa,header nav .wa{background:var(--gold)!important;color:var(--ink)!important}
+.btn.wa:hover{background:#C99A57!important}
 </style>
 <script>
 {
